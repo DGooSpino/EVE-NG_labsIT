@@ -1,4 +1,4 @@
-# Lab 01: Separar equipos en un switch (VLANs)
+# Lab 04: Separar equipos en un switch (VLANs)
 
 En este laboratorio aprendí la lógica básica de cómo un switch divide una red en grupos aislados, sin meterme todavía en routers ni internet.
 

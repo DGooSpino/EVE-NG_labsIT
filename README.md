@@ -19,6 +19,7 @@ Cada laboratorio sigue una estructura modular para facilitar su reproducción y 
 | **02** |(./lab-02-ServerDHCP/) | Servidor DHCP (`dnsmasq` en Alpine Linux)
 | **03** |(./lab-03-VLans&NAt) | Topologia de la LAN
 | **04** |(./lab-04-VLansBasic) | Vlans Configs & Create
+| **05** |(./lab-05-Trunk&Vlans) | Create TrunksPorts & Vlans Test-Ping
 ---
 ## 🛠️ Herramientas y Entorno Utilizado
 * **Emulación de Red:** EVE-NG Community Edition (Bare-Metal)& CiscoPacketTracert
