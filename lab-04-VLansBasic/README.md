@@ -13,9 +13,3 @@ En este laboratorio aprendí la lógica básica de cómo un switch divide una re
 
 - Si `PC1` intenta hacer `ping` a `PC2`, falla (`Request timed out`), porque el switch no deja pasar tráfico entre grupos distintos sin un router o capa 3 de por medio.
 - El switch sigue mostrando los puertos apagados dentro de la `VLAN 1` en `show vlan brief`; eso es normal y no significa que estén funcionando.
-
-## Lo que me falta cerrar
-
-- Ponerle nombre claro al equipo (`SW1`).
-- Apagar los puertos Gigabit que no estoy usando (sobre todo `GigabitEthernet0/2`).
-- Guardar los cambios en memoria (`write memory`) para no perderlos al reiniciar.
